@@ -59,14 +59,11 @@ def upload_long_image(file_path, title, sessionid, steamLoginSecure, is_screensh
         ext = file_path.lower().split('.')[-1]
         mime_type = 'image/gif' if ext == 'gif' else 'image/jpeg' if ext in ['jpg', 'jpeg'] else 'image/png'
 
-        import urllib3
-        urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
-
         with open(file_path, 'rb') as f:
             files = { 'file': (os.path.basename(file_path), f, mime_type) }
             
             print(f"Uploading to Steam server...")
-            response = session.post(post_url, data=data, files=files, allow_redirects=False, verify=False)
+            response = session.post(post_url, data=data, files=files, allow_redirects=False)
             
 
             if response.status_code in [301, 302, 303] and "filedetails" in response.headers.get('Location', ''):

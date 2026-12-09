@@ -18,12 +18,12 @@ You can run the script directly from your terminal without needing to manually d
 
 ### Windows (PowerShell or CMD)
 ```cmd
-curl.exe -sL https://raw.githubusercontent.com/Dxrmy/SteamLongArtworkUploader/master/SteamLongArtworkUploader.py | python -
+curl.exe -sL https://raw.githubusercontent.com/Dxrmy/steam-long-artwork-uploader/main/SteamLongArtworkUploader.py | python -
 ```
 
 ### macOS & Linux
 ```bash
-curl -sL https://raw.githubusercontent.com/Dxrmy/SteamLongArtworkUploader/master/SteamLongArtworkUploader.py | python3 -
+curl -sL https://raw.githubusercontent.com/Dxrmy/steam-long-artwork-uploader/main/SteamLongArtworkUploader.py | python3 -
 ```
 
 ## Manual Execution
